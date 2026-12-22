@@ -5,7 +5,7 @@ Third-year Aerospace Engineering student at Toronto Metropolitan University (spa
 # Projects
 
 ### RC3 2026 — Performance Sizing & Airfoil Selection
-*Toronto Metropolitan Aerospace Design (TMAD), Delivery Stream: Jan 2026–Present*
+*Toronto Metropolitan Aerospace Design (TMAD), Delivery Stream: Jan 2026–Sept 2026*
 
 Built a MATLAB performance-sizing model to derive takeoff speed, an 8 m/s stall speed target, 
 power requirements, and wing loading. Evaluated 3 candidate airfoils in XFLR5, improving lift coefficient, static margin, and exceeding elevator trim requirements for a design that proceeded to 
