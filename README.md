@@ -29,6 +29,21 @@ module) and developed wiring schematics for manufacturing. Contributed to manufa
 
 ---
 
+### Composite Wing Manufacturing & Glider Development
+*Nov 2026–Dec 2026*
+
+Designed, manufactured and flight-tested a lightweight hand-launched glider as part of a five-person engineering team. My contributions focused on composite wing manufacturing, design iteration, weight reduction and hands-on fabrication.
+
+Key contributions and results:
+- Manufactured a 29.5-inch NACA M22 carbon fibre and fibreglass composite wing using mould-based wet hand layup.
+- Reduced wing mass by 24.5%, from 74.2 g to 56.0 g, through post-cure trimming and sanding.
+- Evaluated three airframe concepts based on manufacturability, material availability, structural integrity and weight.
+- Contributed to a final glider mass of 128 g, finishing 26.9% below the 175 g design limit.
+Technical skills: Composite manufacturing, wet hand layup, epoxy processing, design for manufacturing, physical prototyping, surface finishing, assembly and manufacturing troubleshooting.
+- [Final Report](./tmu-composite/)
+
+---
+
 ### Cansat Electrical Sensor Board
 *Aug 2026–Sept 2026*
 
